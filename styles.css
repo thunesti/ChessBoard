@@ -1,0 +1,19 @@
+.board {
+    display: grid;
+    grid-template-columns: repeat(8, 100px);
+    grid-template-rows: repeat(8, 100px);
+    justify-content: center;
+    ;
+}
+
+.white {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(240, 220, 180);
+}
+
+.black {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(170, 130, 100);
+}
